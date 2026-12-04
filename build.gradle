@@ -1,6 +1,6 @@
 // Builds the GhidraThemes extension for a given Ghidra installation.
 //
-//   set GHIDRA_INSTALL_DIR=D:\ghidra_12.1.4_PUBLIC        (Windows)
+//   set GHIDRA_INSTALL_DIR=<path to ghidra_12.1.4_PUBLIC>      (Windows)
 //   export GHIDRA_INSTALL_DIR=/path/to/ghidra_12.1.4_PUBLIC (Linux/macOS)
 //   gradle
 //
