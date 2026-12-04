@@ -45,11 +45,11 @@ save the result as your own theme.
 Requires JDK 21 and Gradle.
 
 ```bat
-set GHIDRA_INSTALL_DIR=D:\ghidra_12.1.4_PUBLIC
-D:\gradle-9.5.0\bin\gradle
+set GHIDRA_INSTALL_DIR=<path to ghidra_12.1.4_PUBLIC>
+gradle
 ```
 
-or `gradle -PGHIDRA_INSTALL_DIR=D:\ghidra_12.1.4_PUBLIC`. Gradle writes the installable zip
+or `gradle -PGHIDRA_INSTALL_DIR=<path to ghidra_12.1.4_PUBLIC>`. Gradle writes the installable zip
 to `dist\`.
 
 ## Install
